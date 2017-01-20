@@ -7,14 +7,14 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://cdn.akamai.steamstatic.com/steamcommunity/public/images/avatars/40/40c7c06c5252ded84aeaf3d2a33512500c7fe739_full.jpg)
+![](vaatimusmaarittely)
 
 
 ### Tiedot
 
 * TuomasL96 / k2679
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
