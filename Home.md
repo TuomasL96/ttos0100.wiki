@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](vaatimusmaarittely)
+![](http://cdn.akamai.steamstatic.com/steamcommunity/public/images/avatars/40/40c7c06c5252ded84aeaf3d2a33512500c7fe739_full.jpg)
 
 
 ### Tiedot
