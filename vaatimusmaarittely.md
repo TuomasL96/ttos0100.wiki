@@ -69,7 +69,6 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ## Sidosryhmäkuva (Stakeholder map)
 ![](https://github.com/TuomasL96/ttos0100/blob/master/Sidosryhm%C3%A4r.png?raw=true)
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 ## Asiakaspolku (Customer Journey)
 
