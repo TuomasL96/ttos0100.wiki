@@ -38,21 +38,21 @@ Tuomas Luukinen, JAMK
 -
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo.
+| Nimi | Mitä tekee | Kuvaus |
+|:-:|:-:|:-:|
+| Opiskelija | Tekee opinnäytetyön ja sen itsearvioinnin | Mikä osa-alue | 
+| Opiskelija 2 | Vaatimus? | Mikä osa-alue | 
+| Ohjaaja 1 | Vaatimus? | Mikä osa-alue | 
+| Ohjaaja 2 | Vaatimus? | Mikä osa-alue | 
+| Koulutusvastaava | Vaatimus? | Mikä osa-alue | 
+| Toimeksiantaja | Vaatimus? | Mikä osa-alue | 
+| Hakkeri | Vaatimus? | Mikä osa-alue | 
 
 ## Sidosryhmäkuva (Stakeholder map)
 ![](https://github.com/TuomasL96/ttos0100/blob/master/sidosryhm%C3%A42.png?raw=true)
 
 
 ## Asiakaspolku (Customer Journey)
-
-
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
