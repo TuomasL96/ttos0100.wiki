@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-JAMK on sähköisen opinnäytetyön arviointijärjestelmän tarpeessa.
+Opinnäytetyön arviointi JAMK:issa vaatii tällä hetkellä paljon paperisotaa, eivätkä kaikki käytä sitä arvioitaessa JAMK:in arvostelupohjaa. JAMK on näin sähköisen opinnäytetyön arviointijärjestelmän tarpeessa.
 
 ### Palvelukuvaus
 
@@ -44,7 +44,7 @@ totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architec
 dicta sunt explicabo.
 
 ## Sidosryhmäkuva (Stakeholder map)
-![](https://github.com/TuomasL96/ttos0100/blob/master/Sidosryhm%C3%A4r.png?raw=true)
+![](https://github.com/TuomasL96/ttos0100/blob/master/Sidosryhm%C3%A42.png?raw=true)
 
 
 ## Asiakaspolku (Customer Journey)
