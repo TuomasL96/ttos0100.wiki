@@ -19,6 +19,13 @@ Asiakas
 ### Ryhmä:
 Asiakas
 
+# Koulutusvastaava Kari
+![Koulutusvataaja Kari](https://img.clipartfest.com/54b7296afe5a4d4055a455c5447b3314_old-cartoon-clipart-image-old-old-people-stick-people-clipart_212-300.jpeg)
+- Iäkäs opettaja joka pitää työstään, mutta ei uusista teknologioista. On järjestelmää vastaan ja tekisi mieluummin kaiken paperille.
+- Arvo: Ura,Perhe
+### Ryhmä:
+Asiakas
+
 # Hakkeri Haavinen
 ![Hakkeri Haavinen](https://github.com/TuomasL96/ttos0100/blob/master/hakkeri.png)
 - 15v tietotekniikasta kiinnostunut teini, jonka harrastuksiin kuuluvat SQL-injektiot ja palvelunestohyökkäykset.
