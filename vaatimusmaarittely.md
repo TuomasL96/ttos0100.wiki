@@ -47,6 +47,8 @@ Tuomas Luukinen, JAMK
 ## Asiakaspolku (Customer Journey)
 ### Oppilaan asiakaspolku
 ![Oppilaan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/Oppilaan%20polku(1).png)
+### Koulutusvastaavan asiakaspolku
+![Koulutusvastaavan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/Koulutusvastaava.png)
 ## Yleiset käyttötapaukset (General Use Cases)
 [Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
