@@ -63,13 +63,12 @@ Tuomas Luukinen, JAMK
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Palvelun pitää toimia JAMK:in verkon ulkopuolella | ei toiminnallinen | Kuka vastaa | 
-| REQ002 | Pitää toimia kaikilla käytetyimmillä selaimilla | ei toiminnallinen | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| REQ001 | Palvelun pitää toimia JAMK:in verkon ulkopuolella | 
+| REQ002 | Pitää toimia kaikilla käytetyimmillä selaimilla | 
+| REQ003 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | 
+
 
 ### Suorituskyky? (Performance)
 - Palvelun käytön olisi hyvä olla sulavaa
