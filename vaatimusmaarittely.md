@@ -45,7 +45,7 @@ Tuomas Luukinen, JAMK
 
 
 ## Asiakaspolku (Customer Journey)
-
+![Oppilaan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/Oppilaan%20polku.png)
 ## Yleiset käyttötapaukset (General Use Cases)
 [Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
