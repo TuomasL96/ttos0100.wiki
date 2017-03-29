@@ -56,12 +56,6 @@ Tuomas Luukinen, JAMK
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
@@ -75,11 +69,7 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 ## Yleiset käyttötapaukset (General Use Cases)
 [Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
-
-
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
