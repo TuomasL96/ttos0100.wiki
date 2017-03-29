@@ -14,12 +14,16 @@ Arviointi tapahtuu jokaiselle osapuolella lähetettävän linkin avulla.
 - Kaikkien osapuolien sähköpostiosoitteet tulee olla tallessa
 - Ohjaaja 2:den täytyy hyväksyä työ arviointikelpoiseksi
 ### Käyttötapauksen kuvaus 
-    1. Ohjaaja 2 on hyväksynyt OP:n arviointia varten
-    2. Palvelu hakee tietokannoista sähköpostiosoitteet. 
-    3. Palvelu luo yksilölliset urlit joiden takana arviointilomakkeet löytyvät.
-    4. Palvelu lähettää sposti viestin kaikille osapuolille sisältäen edellämainitun linkin.
-    5. Käyttäjä avaa lomakkeen.
-    6. Käyttäjä täyttää lomakkeen.
-    7. Käyttäjä lähettää lomakkeen eteenpäin.
-    8. Palvelu tallentaa käyttäjän arvion opinnäytetyötietokantaan.
-    9. Palvelu kertoo käyttäjälle että vastaukset on tallennettu.
+1. Ohjaaja 2 on hyväksynyt OP:n arviointia varten
+2. Palvelu hakee tietokannoista sähköpostiosoitteet. 
+3. Palvelu luo yksilölliset urlit joiden takana arviointilomakkeet löytyvät.
+4. Palvelu lähettää sposti viestin kaikille osapuolille sisältäen edellämainitun linkin.
+5. Käyttäjä avaa lomakkeen.
+6. Käyttäjä täyttää lomakkeen.
+7. Käyttäjä lähettää lomakkeen eteenpäin.
+8. Palvelu tallentaa käyttäjän arvion opinnäytetyötietokantaan.
+9. Palvelu kertoo käyttäjälle että vastaukset on tallennettu.
+### Poikkeukset
+-
+### Lopputulos
+Kaikki käyttäjät ovat arvostelleet opinnäytetyön
