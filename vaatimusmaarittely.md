@@ -52,6 +52,7 @@ Oppilaan asiakastarina
 ![Koulutusvastaavan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/Koulutusvastaava.png)
 ## Yleiset käyttötapaukset (General Use Cases)
 [Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
+
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
