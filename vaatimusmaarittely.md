@@ -63,13 +63,14 @@ Tuomas Luukinen, JAMK
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Opiskelijan tulee antaa vertaisarvioijan tiedot | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| REQ001 | Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot | 
+| REQ002 | Opiskelijan tulee antaa vertaisarvioijan tiedot | 
+| REQ003 | Sovelluksen pitää ilmoittaa kuittauksesta | 
+| REQ004 | Opinnäytetyö pitää pystyä poistamaan. | 
+| REQ005 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. | 
+| REQ006 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi ect ei tapahdu tietyn ajan kuluessa. |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
