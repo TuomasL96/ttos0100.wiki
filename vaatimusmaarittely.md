@@ -73,7 +73,7 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
-
+[Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
 
 
