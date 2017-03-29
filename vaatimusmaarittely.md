@@ -94,10 +94,6 @@ Tuomas Luukinen, JAMK
 
 ## Palvelu MockUp-prototyyppi
 
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
-
-
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
@@ -127,12 +123,12 @@ Tuomas Luukinen, JAMK
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
 
-### Ylläpito (Maintenance)
+
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -145,8 +141,6 @@ Tuomas Luukinen, JAMK
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
 ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testauksen vaatimukset (Testing requirements)
