@@ -34,8 +34,9 @@ Karo Saharinen, JAMK
 Tuomas Luukinen, JAMK
 
 ## Asiakastarina
+Oppilaan asiakastarina
 
--
+
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
