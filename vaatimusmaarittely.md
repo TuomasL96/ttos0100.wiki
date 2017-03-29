@@ -51,36 +51,41 @@ Tuomas Luukinen, JAMK
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | 
-|:-:|:-:|
-| REQ001 | Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot | 
-| REQ002 | Opiskelijan tulee antaa vertaisarvioijan tiedot | 
-| REQ003 | Sovelluksen pitää ilmoittaa kuittauksesta | 
-| REQ004 | Opinnäytetyö pitää pystyä poistamaan. | 
-| REQ005 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. | 
-| REQ006 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi ect ei tapahdu tietyn ajan kuluessa. |
-
+| Id | Vaatimuksen kuvaus | Kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot | Tiedon hallinta |
+| REQ002 | Opiskelijan tulee antaa vertaisarvioijan tiedot | Tiedon hallinta |
+| REQ003 | Sovelluksen pitää ilmoittaa kuittauksesta | Viestintä |
+| REQ004 | Opinnäytetyö pitää pystyä poistamaan. | Tiedon hallinta |
+| REQ005 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. | Tiedon hallinta |
+| REQ006 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi ect ei tapahdu tietyn ajan kuluessa. | Viestintä |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | 
-|:-:|:-:|
-| REQ001 | Palvelun pitää toimia JAMK:in verkon ulkopuolella | 
-| REQ002 | Pitää toimia kaikilla käytetyimmillä selaimilla | 
-| REQ003 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | 
-
+| Id | Vaatimuksen kuvaus | Kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Palvelun pitää toimia JAMK:in verkon ulkopuolella | Käytettävyys |
+| REQ002 | Pitää toimia kaikilla käytetyimmillä selaimilla | Käytettävyys |
+| REQ003 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | Tiedon hallinta |
 
 ### Suorituskyky? (Performance)
-- Palvelun käytön olisi hyvä olla sulavaa
-- Ruuhkanhallintaa saatetaan tarvita joissain tilanteissa.
+
+| Id | Vaatimus | Kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Ruuhkanhallinta | Suorituskykys |
+| REQ002 | Palvelun käytön olisi hyvä olla sulavaa | Suorituskyky |
 
 
 ### Luotettavuus?
-- Palvelun tulee ottaa varmuuskopioita tarpeeksi usein
+| Id | Vaatimus | Kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Palvelun tulee ottaa varmuuskopioita usein | Luotettavuus |
 
 ### Tietoturva?
-- Yhteyden tulee olla aina salattu
-- Käyttäjä tulee varmentaa
+| Id | Vaatimus | Kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Käyttäjä tulee aina varmentaa | Tietoturva |
+| REQ002 | Palvelun tulee käyttää salattua yhteyttä | Tietoturva |
 
 
 ### Käytettävyys
