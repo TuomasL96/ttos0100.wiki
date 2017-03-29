@@ -39,7 +39,7 @@ Tuomas Luukinen, JAMK
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-
+[Profiilikuvaukset](https://github.com/TuomasL96/ttos0100/wiki/Profiilikuvaukset)
 ## Sidosryhmäkuva (Stakeholder map)
 ![](https://github.com/TuomasL96/ttos0100/blob/master/sidosryhm%C3%A42.png?raw=true)
 
