@@ -23,7 +23,7 @@ Opinnäytetyön arviointi JAMK:issa vaatii tällä hetkellä paljon paperisotaa,
 
 ### Palvelukuvaus
 
-Palvelu on sähköinen opinnäytetyön arviointijärjestelmä.
+Palvelu on sähköinen opinnäytetyön arviointijärjestelmä. Järjestelmän on tarkoitus vähentää tarvittavien paperien määrää.
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -38,15 +38,7 @@ Tuomas Luukinen, JAMK
 -
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-| Nimi | Mitä tekee | Kuvaus |
-|:-:|:-:|:-:|
-| Opiskelija | Tekee opinnäytetyön ja sen itsearvioinnin | Mikä osa-alue | 
-| Opiskelija 2 | Vaatimus? | Mikä osa-alue | 
-| Ohjaaja 1 | Vaatimus? | Mikä osa-alue | 
-| Ohjaaja 2 | Vaatimus? | Mikä osa-alue | 
-| Koulutusvastaava | Vaatimus? | Mikä osa-alue | 
-| Toimeksiantaja | Vaatimus? | Mikä osa-alue | 
-| Hakkeri | Vaatimus? | Mikä osa-alue | 
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 ![](https://github.com/TuomasL96/ttos0100/blob/master/sidosryhm%C3%A42.png?raw=true)
