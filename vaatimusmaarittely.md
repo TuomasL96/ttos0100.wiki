@@ -44,7 +44,7 @@ totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architec
 dicta sunt explicabo.
 
 ## Sidosryhmäkuva (Stakeholder map)
-![](https://github.com/TuomasL96/ttos0100/blob/master/Sidosryhm%C3%A42.png?raw=true)
+![](https://github.com/TuomasL96/ttos0100/blob/master/sidosryhm%C3%A42.png?raw=true)
 
 
 ## Asiakaspolku (Customer Journey)
