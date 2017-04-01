@@ -4,7 +4,7 @@
 Opinnäytetyö arvioidaan lomakkeella johonka linkki tulee sähköpostilla. arvostelu 1-5, myös vapaa kommentti -kenttä.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
-[Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
+[Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
 ### Ominaisuuten littyvä käyttöliittymä tai mockup
 ![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/kuva3.1.png?raw=true)
