@@ -134,11 +134,12 @@ Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merk
 ### Testattavuus
 | Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|
-| REQ001 | Pitää pystyä kirjautumaan sisään oikeilla tunnuksilla | Testattavuus | 
+| REQ001 | [Sisäänkirjautuminen](https://github.com/TuomasL96/ttos0100/wiki/Sis%C3%A4%C3%A4nkirjautuminen-testi)| Testattavuus | 
 | REQ002 | Tiedostojen uploadaaminen | Testattavuus | 
 | REQ003 | Lomakkeen täyttö | Testattavuus | 
 | REQ004 | Käyttäjien täytyy uloskirjautua automaattisesti x ajan kuluttua | Testattavuus | 
-| REQ005 | Arviointilinkkien luonti | Testattavuus | 
+
+| REQ005 | [Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi) | Testattavuus | 
 
 *Lähteet*
 
