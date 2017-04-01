@@ -7,7 +7,7 @@ Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia.
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
 
-### Ominaisuuten littyvä käyttöliittymä tai mockup
+### Ominaisuuten liittyvä käyttöliittymä tai mockup
 ![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/huomio.png?raw=true)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
