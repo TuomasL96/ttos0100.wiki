@@ -125,19 +125,16 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 ### Testattavuus
 | Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|
-| REQ001 | [Sisäänkirjautuminen](https://github.com/TuomasL96/ttos0100/wiki/Sis%C3%A4%C3%A4nkirjautuminen-testi)| Testattavuus | 
-| REQ002 | Tiedostojen uploadaaminen | Testattavuus | 
-| REQ003 | Lomakkeen täyttö | Testattavuus | 
-| REQ004 | Käyttäjien täytyy uloskirjautua automaattisesti x ajan kuluttua | Testattavuus | 
-| REQ005 | [Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi) | Testattavuus | 
+| TT001 | [Sisäänkirjautuminen](https://github.com/TuomasL96/ttos0100/wiki/Sis%C3%A4%C3%A4nkirjautuminen-testi)| Testattavuus | 
+| TT002 | [Tiedostojen uploadaaminen](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | Testattavuus | 
+| TT003 | Lomakkeen täyttö | Testattavuus | 
+| TT004 | Käyttäjien täytyy uloskirjautua automaattisesti x ajan kuluttua | Testattavuus | 
+| TT005 | [Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi) | Testattavuus | 
 
 *Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+
 
