@@ -24,6 +24,6 @@ Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia.
 ### Ominaisuuteen liittyvät testitapaukset
 | Testi | 
 |:-:|
-| Testi 2 - Ilmoitukset | 
+| T[Testi 4: Ilmoitukset](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-testi)| 
 
 
