@@ -23,7 +23,7 @@ Opinnäytetyön arviointi JAMK:issa vaatii tällä hetkellä paljon paperisotaa,
 
 ### Palvelukuvaus
 
-Palvelu on sähköinen opinnäytetyön arviointijärjestelmä. Järjestelmän on tarkoitus vähentää tarvittavien paperien määrää.
+Palvelu on sähköinen opinnäytetyön arviointijärjestelmä, jossa opinnäytetyön korjaaminen ja arviointi tapahtuu. Järjestelmän on tarkoitus vähentää tarvittavien paperien määrää.
 
 ### Vaatimusmäärittelytyön tilaaja
 
