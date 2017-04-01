@@ -134,11 +134,11 @@ Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merk
 ### Testattavuus
 | Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|
-| REQ00x | Pitää pystyä kirjautumaan sisään oikeilla tunnuksilla | Testattavuus | 
-| REQ00x | Tiedostojen uploadaaminen | Testattavuus | 
-| REQ00x | Lomakkeen täyttö | Testattavuus | 
-| REQ00x | Käyttäjien täytyy uloskirjautua automaattisesti x ajan kuluttua | Testattavuus | 
-| REQ00x | Arviointilinkkien luonti | Testattavuus | 
+| REQ001 | Pitää pystyä kirjautumaan sisään oikeilla tunnuksilla | Testattavuus | 
+| REQ002 | Tiedostojen uploadaaminen | Testattavuus | 
+| REQ003 | Lomakkeen täyttö | Testattavuus | 
+| REQ004 | Käyttäjien täytyy uloskirjautua automaattisesti x ajan kuluttua | Testattavuus | 
+| REQ005 | Arviointilinkkien luonti | Testattavuus | 
 
 *Lähteet*
 
