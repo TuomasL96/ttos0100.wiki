@@ -12,8 +12,6 @@
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
@@ -40,13 +38,10 @@ Ohjaaja saa sähköpostissaan ilmoituksen, että hän tulee olemaan henkilön x 
 
 Ohjaaja saa raportin uusista versioista ilmoituksen, hän voi syöttää raportin luettuaan järjestelmään korjausehdotuksia.
 
-Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merkitsee ohjaaja raportin versioksi 0.99 ja lähettää sen ohjaaja 2:lle. 
+Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merkitsee ohjaaja raportin versioksi 0.99 ja 
+lähettää sen ohjaaja 2:lle. 
 
 Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden mukaisesti. Ohjaaja saa linkin työn arviointiin ja hän arvioi sen
-
-
-
-
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
@@ -56,10 +51,11 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 
 
 ## Asiakaspolku (Customer Journey)
-### Oppilaan asiakaspolku
+- Oppilaan asiakaspolku
 ![Oppilaan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/Oppilaan%20polku(1).png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
+
 [Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
@@ -119,7 +115,7 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 
 | Ominaisuus | Prioriteetti | 
 | :-: | :-: | 
-| [Muistutus](https://github.com/TuomasL96/ttos0100/wiki/Muistutus-Ominaisuus) |Keskitaso | 
+| [Ilmoitus](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-Ominaisuus) |Keskitaso | 
 | [Upload](https://github.com/TuomasL96/ttos0100/wiki/Upload-ominaisuus) | Korkea | 
 | [Arvostelu](https://github.com/TuomasL96/ttos0100/wiki/Arvostelu-ominaisuus) | Korkea |
 
