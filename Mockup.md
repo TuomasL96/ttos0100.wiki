@@ -3,7 +3,9 @@
 ![login](https://github.com/TuomasL96/ttos0100/blob/master/kuva1.png?raw=true)
 ### Opiskelijan päänäyttö
 ![opiskelijan näyttö](https://github.com/TuomasL96/ttos0100/blob/master/kuva2.png?raw=true)
-### Huomautus opettajalle
+### Ohjaajan näyttö
+![ohjaajan näyttö](https://github.com/TuomasL96/ttos0100/blob/master/kuva4.png?raw=true)
+### Huomautus ohjaajalle
 ![huomautus](https://github.com/TuomasL96/ttos0100/blob/master/huomio.png?raw=true)
 ### saadut arviot -näyttö
 ![arviointinäyttö](https://github.com/TuomasL96/ttos0100/blob/master/Kuva5.png?raw=true)
