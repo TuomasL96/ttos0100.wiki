@@ -80,7 +80,7 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 | REQ007 | Teidostojen uploadaaminen | toiminnallinen |
 | REQ008 | Arvostelu linkkien toiminta loppuu arvostelun jälkeen | toiminnallinen |
 | REQ009 | Käyttäjät kirjataan ulos tietyn aikamäärän poissaolon jälkeen | toiminnallinen |
-| REQ0010 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
+| REQ010 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
@@ -113,19 +113,15 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 | REQ002 | Palvelun tulee käyttää salattua yhteyttä | Tietoturva |
 
 ## Palvelu MockUp-prototyyppi
-
+[Mockup](https://github.com/TuomasL96/ttos0100/wiki/Mockup)
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Muistutus](https://github.com/TuomasL96/ttos0100/wiki/Muistutus-Ominaisuus) | | |
 | [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+
 
 # Testauksen vaatimukset (Testing requirements)
 
