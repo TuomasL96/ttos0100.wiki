@@ -4,9 +4,9 @@
 ### Opiskelijan päänäyttö
 ![opiskelijan näyttö](https://github.com/TuomasL96/ttos0100/blob/master/kuva2.png?raw=true)
 ### Ohjaajan näyttö
-- huomautusruutu puuttuu
+- ilmoitukset -ruutu puuttuu
 ![ohjaajan näyttö](https://github.com/TuomasL96/ttos0100/blob/master/kuva4.png?raw=true)
-### Huomautus ohjaajalle
+### Tärkeä ilmoitus ohjaajalle
 ![huomautus](https://github.com/TuomasL96/ttos0100/blob/master/huomio.png?raw=true)
 ### saadut arviot -näyttö
 ![arviointinäyttö](https://github.com/TuomasL96/ttos0100/blob/master/Kuva5.png?raw=true)
