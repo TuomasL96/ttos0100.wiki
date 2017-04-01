@@ -83,24 +83,19 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|
 | REQ001 | Palvelun pitää toimia JAMK:in verkon ulkopuolella | Käytettävyys |
-| REQ002 | Pitää toimia kaikilla käytetyimmillä selaimilla | Käytettävyys |
-| REQ003 | Virheilmoitkset selkeitä | Käytettävyys |
-| REQ004 | Näkörajoitteisille sopiva käyttöliittymä | Käytettävyys |
-| REQ005 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | Tiedon hallinta |
+| REQ002 | Palvelun tulee ottaa varmuuskopioita usein | Tiedon hallinta |
+| REQ003 | Pitää toimia kaikilla käytetyimmillä selaimilla | Käytettävyys |
+| REQ004 | Virheilmoitkset selkeitä | Käytettävyys |
+| REQ005 | Näkörajoitteisille sopiva käyttöliittymä | Käytettävyys |
+| REQ006 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | Tiedon hallinta |
 
 ### Suorituskyky? (Performance)
 
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Ruuhkanhallinta | Suorituskykys |
-| REQ002 | Palvelun käytön olisi hyvä olla sulavaa | Suorituskyky |
-
-
-### Luotettavuus?
-| Id | Vaatimus | Kategoria |
-|:-:|:-:|:-:|
-| REQ001 | Palvelun tulee ottaa varmuuskopioita usein | Luotettavuus |
-| REQ002 | Kuormanhallinta | Luotettavuus |
+| REQ001 | Palvelua toimii vaikka käyttäjiä olisi paljon (ruuhkanhallinta) | Suorituskykys |
+| REQ002 | Palvelu  | Suorituskyky |
+| REQ003 | Palvelun käyttö on "sulavaa" | Suorituskyky |
 
 ### Tietoturva?
 | Id | Vaatimus | Kategoria |
