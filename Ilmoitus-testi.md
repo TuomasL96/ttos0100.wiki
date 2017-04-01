@@ -20,6 +20,9 @@ Kaikkien ilmoitusten tulee toimia.
 Käyttäjä on palvelun sisäänkirjautumisnäytöllä.
 Ohjaaja 1 ei ole antanut korjausehdotuksia pitkään aikaan.
 
+ ### Testiaskeleet (Test Steps)
+| Testiaskel | Odotettu tulos |
+|:-:|:-:|
 | 1. Ohjaaja 1 kirjautuu sisään | Ohjaaja 1 saa ilmoituksen opinnäytetyön uusista versioista  |
 | 2. Ohjaaja 1 painaa "OK" painiketta |  |
 | 3. Ohjaaja 1 antaa korjausehdotuksia ja kirjautuu ulos|  |
