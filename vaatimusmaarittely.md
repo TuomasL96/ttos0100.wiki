@@ -104,6 +104,7 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 | REQ002 | Palvelun tulee käyttää salattua yhteyttä | Tietoturva |
 
 ## Palvelu MockUp-prototyyppi
+![mockup ](https://github.com/TuomasL96/ttos0100/blob/master/kuva1.png)
 [Mockup](https://github.com/TuomasL96/ttos0100/wiki/Mockup)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
