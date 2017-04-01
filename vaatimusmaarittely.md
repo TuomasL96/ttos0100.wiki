@@ -94,7 +94,7 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
 | REQ001 | Palvelua toimii vaikka käyttäjiä olisi paljon (ruuhkanhallinta) | Suorituskykys |
-| REQ002 | Palvelu  | Suorituskyky |
+| REQ002 | Palvelu toimii ilman flashia tai muita laajennuksia  | Suorituskyky/tietoturva |
 | REQ003 | Palvelun käyttö on "sulavaa" | Suorituskyky |
 
 ### Tietoturva?
