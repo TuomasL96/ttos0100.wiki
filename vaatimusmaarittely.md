@@ -86,7 +86,9 @@ Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merk
 |:-:|:-:|:-:|
 | REQ001 | Palvelun pitää toimia JAMK:in verkon ulkopuolella | Käytettävyys |
 | REQ002 | Pitää toimia kaikilla käytetyimmillä selaimilla | Käytettävyys |
-| REQ003 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | Tiedon hallinta |
+| REQ003 | Virheilmoitkset selkeitä | Käytettävyys |
+| REQ004 | Näkörajoitteisille sopiva käyttöliittymä | Käytettävyys |
+| REQ005 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | Tiedon hallinta |
 
 ### Suorituskyky? (Performance)
 
@@ -107,15 +109,6 @@ Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merk
 |:-:|:-:|:-:|
 | REQ001 | Käyttäjä tulee aina varmentaa | Tietoturva |
 | REQ002 | Palvelun tulee käyttää salattua yhteyttä | Tietoturva |
-
-
-### Käytettävyys
-| Id | Vaatimus | Kategoria |
-|:-:|:-:|:-:|
-| REQ001 | Virheilmoitkset selkeitä | Käytettävyys |
-| REQ002 | Näkörajoitteisille sopiva käyttöliittymä | Käytettävyys |
-| REQ003 | Lokalisaatio| Käytettävyys |
-
 
 ## Palvelu MockUp-prototyyppi
 
