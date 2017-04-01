@@ -107,6 +107,7 @@ Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merk
 
 
 ### Käytettävyys
+| Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
 | REQ001 | Virheilmoitkset selkeitä | Käytettävyys |
 | REQ002 | Näkörajoitteisille sopiva käyttöliittymä | Käytettävyys |
