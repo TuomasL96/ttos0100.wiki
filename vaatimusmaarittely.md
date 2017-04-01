@@ -34,14 +34,13 @@ Tuomas Luukinen, JAMK
 ## Asiakastarina
 - Ohjaaja 1 asiakastarina
 
-Ohjaaja saa sähköpostissaan ilmoituksen, että hän tulee olemaan henkilön x ohjaaja opinnäytetyöhön aiheelta x.
+Opettaja Olli saa sähköpostissaan ilmoituksen, että hän tulee toimimaan opiskelija olivian ohjaajana opinnäytetyöhön aiheelta juttu123ab
 
-Ohjaaja saa raportin uusista versioista ilmoituksen, hän voi syöttää raportin luettuaan järjestelmään korjausehdotuksia.
+Olli saa opinnäytetyön uusista versioista ilmoituksen. Raportin luettuaan hän lähettää Olivialle korjausehdotuksia.
 
-Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merkitsee ohjaaja raportin versioksi 0.99 ja 
-lähettää sen ohjaaja 2:lle. 
+Tämä pallottelu jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merkitsee Olli raportin versioksi 0.99 ja lähettää sen ohjaaja 2:lle, eli Hennalle. 
 
-Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden mukaisesti. Ohjaaja saa linkin työn arviointiin ja hän arvioi sen
+Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niiden mukaisesti. Olli saa sähköpostiin linkin opinnäytetyön arviointiin ja hän arvioi sen.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
