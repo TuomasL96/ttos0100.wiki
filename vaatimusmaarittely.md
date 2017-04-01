@@ -123,10 +123,10 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 | Id | Vaatimuksen kuvaus | Lähde | kategoria | 
 |:-:|:-:|:-:|:-:|
 | TT001 | [Sisäänkirjautuminen](https://github.com/TuomasL96/ttos0100/wiki/Sis%C3%A4%C3%A4nkirjautuminen-testi)| [REQ007](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements) | Testattavuus | 
-| TT002 | [Tiedostojen uploadaaminen](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | | Testattavuus | 
-| TT003 | [Arviointilomakkeen täyttö](https://github.com/TuomasL96/ttos0100/wiki/Arviointilomakkeen-t%C3%A4ytt%C3%B6-testi) | | Testattavuus | 
-| TT004 | [Ilmoitusten toimivuus](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-testi) | | Testattavuus | 
-| TT005 | [Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi) | | Testattavuus | 
+| TT002 | [Tiedostojen uploadaaminen](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | [REQ007](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) | Testattavuus | 
+| TT003 | [Arviointilomakkeen täyttö](https://github.com/TuomasL96/ttos0100/wiki/Arviointilomakkeen-t%C3%A4ytt%C3%B6-testi) | [REQ010](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | [REQ007](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) | Testattavuus | 
+| TT004 | [Ilmoitusten toimivuus](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-testi) | [Tiedostojen uploadaaminen](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | [REQ003,REQ006,REQ009](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) | Testattavuus | 
+| TT005 | [Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi) | [Tiedostojen uploadaaminen](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | [REQ008](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) | Testattavuus | 
 
 # Lähteet
 
