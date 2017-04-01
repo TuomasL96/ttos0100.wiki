@@ -3,15 +3,17 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
+* [Johdatus](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#johdatus)
+* [Asiakastarina](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+* [Sidosryhmäkuva](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
+* [Asiakaspolku](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
+* [Yleiset käyttötapaukset](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
+* [Touchpoint](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#touchpoint-sequence-diagram)
+* [Yleiset toiminnalliset vaatimukset](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
@@ -115,8 +117,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 | [Arvostelu](https://github.com/TuomasL96/ttos0100/wiki/Arvostelu-ominaisuus) | Korkea |
 
 
-# Testauksen vaatimukset (Testing requirements)
-
+# Testaus ja laadunvarmistus
 ### Testattavuus
 | Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|
