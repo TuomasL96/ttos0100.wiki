@@ -133,7 +133,7 @@ Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merk
 
 ### Testattavuus
 | Id | Vaatimuksen kuvaus | kategoria | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ00x | Pitää pystyä kirjautumaan sisään oikeilla tunnuksilla | Testattavuus | 
 | REQ00x | Tiedostojen uploadaaminen | Testattavuus | 
 | REQ00x | Lomakkeen täyttö | Testattavuus | 
