@@ -12,12 +12,12 @@ Opinnäytetyön arviointilomakkeen toiminta
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Käyttäjän pitää pystyä lähettämään useita tiedostoja | toiminnallinen |
-| REQ001 | Käyttäjän pitää pystyä lähettämään useita tiedostoja | toiminnallinen |
-
-
+| REQ001 | Satunnaiset arvostelulinkit | toiminnallinen |
+| REQ002 | arvostelulinkit sähköpostitse | toiminnallinen |
+| REQ003 | arvostelulinkit lakkaavat toimimasta kun työ on arvosteltu | toiminnallinen |
+| REQ004 | Arvostelulomakkeessa oltava linkki josta lukea opinnäytetyö | toiminnallinen |
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Tiedostot pitää tarkistaa turvallisiksi | tietoturva |
+| REQ001 | Pitää pystyä jatkamaan arvostelua myöhemmin | ei-toiminnallinen |
