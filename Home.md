@@ -13,7 +13,7 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * TuomasL96 / k2679
-* Versionumero 0.1
+* Versionumero 1.0
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
