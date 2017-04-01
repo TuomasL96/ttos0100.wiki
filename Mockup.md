@@ -7,7 +7,7 @@
 - ilmoitukset -ruutu puuttuu
 ![ohjaajan näyttö](https://github.com/TuomasL96/ttos0100/blob/master/kuva4.png?raw=true)
 ### Tärkeä ilmoitus ohjaajalle
-![huomautus](https://github.com/TuomasL96/ttos0100/blob/master/huomio.png?raw=true)
+![huomautus](https://github.com/TuomasL96/ttos0100/blob/master/aikakatkaisu.png?raw=true)
 ### Koulutusvastaavan näyttö
 ![koulutusvastaavan näyttö](https://github.com/TuomasL96/ttos0100/blob/master/kuva6.png?raw=true)
 ### saadut arviot -näyttö
