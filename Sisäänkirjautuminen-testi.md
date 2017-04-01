@@ -2,11 +2,11 @@
 
 - Testitapauksen suunnittelija: Tuomas
 - Testitapauksen hyväksyjä: Tuomas
-- Luontipvm : 31.03.2017
+- Luontipvm : 1.4.2017
 
 ### Päivityshistoria
 
-    versio 0.1 - 31.03.2017 - Tuomas - testitapaus luotu
+    versio 0.1 - 1.4.2017 - Tuomas - testitapaus luotu
 
 ### Testin kuvaus
 
