@@ -8,7 +8,7 @@ Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia.
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
 
 ### Ominaisuuten liittyvä käyttöliittymä tai mockup
-![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/huomio.png?raw=true)
+![käyttöliittymä](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-testi)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
