@@ -48,8 +48,7 @@ Oppilaan asiakastarina
 ## Asiakaspolku (Customer Journey)
 ### Oppilaan asiakaspolku
 ![Oppilaan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/Oppilaan%20polku(1).png)
-### Koulutusvastaavan asiakaspolku
-![Koulutusvastaavan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/Koulutusvastaava.png)
+
 ## Yleiset käyttötapaukset (General Use Cases)
 [Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
@@ -59,12 +58,16 @@ Oppilaan asiakastarina
 
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot | Tiedon hallinta |
-| REQ002 | Opiskelijan tulee antaa vertaisarvioijan tiedot | Tiedon hallinta |
-| REQ003 | Sovelluksen pitää ilmoittaa kuittauksesta | Viestintä |
-| REQ004 | Opinnäytetyö pitää pystyä poistamaan. | Tiedon hallinta |
-| REQ005 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. | Tiedon hallinta |
-| REQ006 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi ect ei tapahdu tietyn ajan kuluessa. | Viestintä |
+| REQ001 | Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot | toiminnallinen |
+| REQ002 | Opiskelijan tulee antaa vertaisarvioijan tiedot | toiminnallinen |
+| REQ003 | Sovelluksen pitää ilmoittaa kuittauksesta | toiminnallinen|
+| REQ004 | Opinnäytetyö pitää pystyä poistamaan. | toiminnallinen |
+| REQ005 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. | toiminnallinen |
+| REQ006 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi ect ei tapahdu tietyn ajan kuluessa. | toiminnallinen |
+| REQ007 | Teidostojen uploadaaminen | toiminnallinen |
+| REQ008 | Arvostelu linkkien toiminta loppuu arvostelun jälkeen | toiminnallinen |
+| REQ009 | Käyttäjät kirjataan ulos tietyn aikamäärän poissaolon jälkeen | toiminnallinen |
+| REQ0010 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
@@ -95,7 +98,10 @@ Oppilaan asiakastarina
 
 
 ### Käytettävyys
-
+|:-:|:-:|:-:|
+| REQ001 | Virheilmoitkset selkeitä | Käytettävyys |
+| REQ002 | Näkörajoitteisille sopiva käyttöliittymä | Käytettävyys |
+| REQ003 | Lokalisaatio| Käytettävyys |
 
 
 ## Palvelu MockUp-prototyyppi
