@@ -8,7 +8,7 @@ Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia.
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
 
 ### Ominaisuuten liittyvä käyttöliittymä tai mockup
-- tämän viestin sijasta voisi tulla esim. ilmoitus uusista opinnäytetyön versioista.
+- tämän viestin sijasta voisi tulla esim. varmistus uloskirjautumisesta tai tiedoston lähettämisestä.
 ![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/aikakatkaisu.png?raw=true)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
