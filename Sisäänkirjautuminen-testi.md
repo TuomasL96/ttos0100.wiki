@@ -36,5 +36,5 @@ Palvelu on päällä. Kirjautumissivu on auki.
 ### Testin lopputilanne
 Kirjautumiset onnistuvat ja käyttäjät saavat oikeat sivut
 
-###Testin tulos (Pass/Fail Criteria)
+### Testin tulos (Pass/Fail Criteria)
 Kaikki kirjautumiset menevät oikeille sivuille
