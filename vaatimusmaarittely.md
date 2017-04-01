@@ -128,34 +128,16 @@ Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merk
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
-
-
-
-
-
-
-
-
-
-
-
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-### Dokumentit, standardit ja lähteet
-
-
-
+| REQ00x | Pitää pystyä kirjautumaan sisään oikeilla tunnuksilla | Testattavuus | 
+| REQ00x | Tiedostojen uploadaaminen | Testattavuus | 
+| REQ00x | Lomakkeen täyttö | Testattavuus | 
+| REQ00x | Käyttäjien täytyy uloskirjautua automaattisesti x ajan kuluttua | Testattavuus | 
+| REQ00x | Arviointilinkkien luonti | Testattavuus | 
 
 *Lähteet*
 
