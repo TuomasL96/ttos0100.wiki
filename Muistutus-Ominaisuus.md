@@ -1,8 +1,8 @@
-## Muistutus
+## Ilmoitus
 
 ### Kuvaus
 
-Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia. Oppilaalle tulee ilmoitus jos et ole kuitannut ehdotetuja korjauksia.
+Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia. Oppilaalle tulee ilmoitus jos et ole kuitannut ehdotetuja korjauksia. Myös automaattisesta uloskirjautumisesta ilmoitetaan etukäteen.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
@@ -24,6 +24,6 @@ Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia.
 ### Ominaisuuteen liittyvät testitapaukset
 | Testi | 
 |:-:|
-| Testi 2 - Muistutukset | 
+| Testi 2 - Ilmoitukset | 
 
 
