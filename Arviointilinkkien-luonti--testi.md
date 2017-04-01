@@ -30,7 +30,7 @@ Järjestelmään on kirjauduttu Ohjaaja 2 -tunnuksilla.
 | 5. Käyttäjä lukee sähköpostilinkin | Linkki on toimiva ja sinulle tarkoitettu |
 
 ### Huomioitavaa testin aikana
-- Tulee testata useilla eri käyttäjätunnuksilla
+- Tulee testata eri selaimilla
 
 ### Testin lopputilanne
 Kaikki osapuolet ovat saaneet toimivan ja oikean sähköpostilinkin.
