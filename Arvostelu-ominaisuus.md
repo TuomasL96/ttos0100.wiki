@@ -7,7 +7,7 @@ Opinnäytetyön arviointilomakkeen toiminta
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
 
 ### Ominaisuuten littyvä käyttöliittymä tai mockup
-![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/kuva2.png)
+![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/kuva3.png?raw=true)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
