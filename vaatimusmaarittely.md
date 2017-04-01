@@ -15,7 +15,7 @@
 * [Palvelu MockUp](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Testaus ja laadunvarmistus](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#testaus-ja-laadunvarmistus)
-* [Lähteet](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#Lähteet)
+* [Lähteet](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#l%C3%A4hteet)
 
 ## Johdatus
 
