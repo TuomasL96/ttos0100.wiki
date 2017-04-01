@@ -89,6 +89,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 | REQ004 | Virheilmoitkset selkeitä | Käytettävyys |
 | REQ005 | Näkörajoitteisille sopiva käyttöliittymä | Käytettävyys |
 | REQ006 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | Tiedon hallinta |
+| REQ007 | Järjestelmään voi kirjautua JAMK:in tunnuksilla | Käytettävyys |
 
 ### Suorituskyky? (Performance)
 
@@ -101,7 +102,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 ### Tietoturva?
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Käyttäjä tulee aina varmentaa | Tietoturva |
+| REQ001 | Ainakin ensimmäisellä sisäänkirjautumisella pitää käyttäjä varmentaa esim. pankkitunnuksilla | Tietoturva |
 | REQ002 | Palvelun tulee käyttää salattua yhteyttä | Tietoturva |
 
 ## Palvelu MockUp-prototyyppi
@@ -121,7 +122,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 ### Testattavuus
 | Id | Vaatimuksen kuvaus | Lähde | kategoria | 
 |:-:|:-:|:-:|:-:|
-| TT001 | [Sisäänkirjautuminen](https://github.com/TuomasL96/ttos0100/wiki/Sis%C3%A4%C3%A4nkirjautuminen-testi)| | Testattavuus | 
+| TT001 | [Sisäänkirjautuminen](https://github.com/TuomasL96/ttos0100/wiki/Sis%C3%A4%C3%A4nkirjautuminen-testi)| [REQ007](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements) | Testattavuus | 
 | TT002 | [Tiedostojen uploadaaminen](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | | Testattavuus | 
 | TT003 | [Arviointilomakkeen täyttö](https://github.com/TuomasL96/ttos0100/wiki/Arviointilomakkeen-t%C3%A4ytt%C3%B6-testi) | | Testattavuus | 
 | TT004 | [Ilmoitusten toimivuus](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-testi) | | Testattavuus | 
