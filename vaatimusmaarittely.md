@@ -14,8 +14,8 @@
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Testaus ja laadunvarmistus](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#testaus-ja-laadunvarmistus)
+* [Lähteet](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#Lähteet)
 
 ## Johdatus
 
@@ -127,7 +127,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 | TT004 | [Ilmoitusten toimivuus](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-testi) | Testattavuus | 
 | TT005 | [Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi) | Testattavuus | 
 
-*Lähteet*
+#Lähteet
 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
