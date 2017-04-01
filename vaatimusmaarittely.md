@@ -114,13 +114,14 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 
 ## Palvelu MockUp-prototyyppi
 [Mockup](https://github.com/TuomasL96/ttos0100/wiki/Mockup)
+
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Muistutus](https://github.com/TuomasL96/ttos0100/wiki/Muistutus-Ominaisuus) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| Ominaisuus | Prioriteetti | 
+| :-: | :-: | 
+| [Muistutus](https://github.com/TuomasL96/ttos0100/wiki/Muistutus-Ominaisuus) |Keskitaso | 
+| [Upload](https://github.com/TuomasL96/ttos0100/wiki/Upload-ominaisuus) | Korkea | 
+| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | |
 
 
 # Testauksen vaatimukset (Testing requirements)
