@@ -1,4 +1,4 @@
-#Mockup Prototyyppi
+
 ### login
 ![login](https://github.com/TuomasL96/ttos0100/blob/master/kuva1.png?raw=true)
 ### Opiskelijan päänäyttö
