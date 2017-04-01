@@ -127,7 +127,7 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 |:-:|:-:|:-:|
 | TT001 | [Sisäänkirjautuminen](https://github.com/TuomasL96/ttos0100/wiki/Sis%C3%A4%C3%A4nkirjautuminen-testi)| Testattavuus | 
 | TT002 | [Tiedostojen uploadaaminen](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | Testattavuus | 
-| TT003 | Lomakkeen täyttö | Testattavuus | 
+| TT003 | [Arviointilomakkeen täyttö](https://github.com/TuomasL96/ttos0100/wiki/Arviointilomakkeen-t%C3%A4ytt%C3%B6-testi) | Testattavuus | 
 | TT004 | Käyttäjien täytyy uloskirjautua automaattisesti x ajan kuluttua | Testattavuus | 
 | TT005 | [Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi) | Testattavuus | 
 
