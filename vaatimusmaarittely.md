@@ -40,7 +40,9 @@ Ohjaaja saa sähköpostissaan ilmoituksen, että hän tulee olemaan henkilön x 
 
 Ohjaaja saa raportin uusista versioista ilmoituksen, hän voi syöttää raportin luettuaan järjestelmään korjausehdotuksia.
 
-Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merkitsee ohjaaja raportin versioksi 0.99 ja lähettää sen ohjaaja 2:lle.
+Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merkitsee ohjaaja raportin versioksi 0.99 ja lähettää sen ohjaaja 2:lle. 
+
+Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden mukaisesti. Ohjaaja saa linkin työn arviointiin ja hän arvioi raportin.
 
 
 
