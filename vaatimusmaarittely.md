@@ -35,8 +35,11 @@ Tuomas Luukinen, JAMK
 
 ## Asiakastarina
 - Ohjaaja 1 asiakastarina
+
 Ohjaaja saa sähköpostissaan ilmoituksen, että hän tulee olemaan henkilön x ohjaaja opinnäytetyöhön aiheelta x.
+
 Ohjaaja saa raportin uusista versioista ilmoituksen, hän voi syöttää raportin luettuaan järjestelmään korjausehdotuksia.
+
 Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merkitsee ohjaaja raportin versioksi 0.99 ja lähettää sen ohjaaja 2:lle.
 
 
