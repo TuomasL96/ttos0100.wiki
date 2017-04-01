@@ -121,7 +121,7 @@ Ohjaaja 2 on antanut viimeiset korjausehdotukset ja oppilas korjannut niiden muk
 | :-: | :-: | 
 | [Muistutus](https://github.com/TuomasL96/ttos0100/wiki/Muistutus-Ominaisuus) |Keskitaso | 
 | [Upload](https://github.com/TuomasL96/ttos0100/wiki/Upload-ominaisuus) | Korkea | 
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | |
+| [Arvostelu](https://github.com/TuomasL96/ttos0100/wiki/Arvostelu-ominaisuus) | Korkea |
 
 
 # Testauksen vaatimukset (Testing requirements)
