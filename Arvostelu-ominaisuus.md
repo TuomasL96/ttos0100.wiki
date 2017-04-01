@@ -1,7 +1,7 @@
 ## Opinnäytetyön Arvostelu 
 
 ### Kuvaus
-Opinnäytetyö arvioidaan lomakkeella johonka linkki tulee sähköpostilla. arvostelu 1-5 (ja mahd. vapaa kommentti kenttä)
+Opinnäytetyö arvioidaan lomakkeella johonka linkki tulee sähköpostilla. arvostelu 1-5, myös vapaa kommentti -kenttä.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
