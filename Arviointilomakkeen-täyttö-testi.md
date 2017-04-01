@@ -34,7 +34,7 @@ Käyttäjä on avannut arviointilomakkeen.
 
 ### Testin lopputilanne
 
-Arviointi onnistuu kaikilla selaimilla ja kaikilla käyttäjillä.
+Opinnäytetyö on saanut arvion kaikilta käyttäjiltä ja kaikki käytetyimmät selaimet toimivat
 
 ### Testin tulos (Pass/Fail Criteria)
-Kaikki odotetut tulokset täytetään
+Arviointi onnistuu kaikilla käyttäjillä.
