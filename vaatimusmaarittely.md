@@ -138,7 +138,6 @@ Tämä jatkuu, kunnes ehdotettavia korjauksia ei enää ole. Tässä kohtaa merk
 | REQ002 | Tiedostojen uploadaaminen | Testattavuus | 
 | REQ003 | Lomakkeen täyttö | Testattavuus | 
 | REQ004 | Käyttäjien täytyy uloskirjautua automaattisesti x ajan kuluttua | Testattavuus | 
-
 | REQ005 | [Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi) | Testattavuus | 
 
 *Lähteet*
