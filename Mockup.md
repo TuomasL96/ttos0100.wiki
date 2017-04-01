@@ -8,4 +8,4 @@
 ### saadut arviot -näyttö
 ![arviointinäyttö](https://github.com/TuomasL96/ttos0100/blob/master/Kuva5.png?raw=true)
 ### Arviointinäyttö
-![arviointinäyttö](https://github.com/TuomasL96/ttos0100/blob/master/kuva3.png?raw=true)
+![arviointinäyttö](https://github.com/TuomasL96/ttos0100/blob/master/kuva3.1.png?raw=true)
