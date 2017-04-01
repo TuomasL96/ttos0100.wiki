@@ -11,5 +11,19 @@ Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia.
 ![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/huomio.png?raw=true)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+| Id | Vaatimus | Kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Sivulta ei voi jatkaa ennen kuin painaa OK | toiminnallinen |
+
+
+### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
+| Id | Vaatimus | Kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Aukeaa vain sivua vaihdettaessa, ei kesken kaiken. | toiminnallinen |
+
+### Ominaisuuteen liittyvät testitapaukset
+| Testi | 
+|:-:|
+| Testi 2 - Muistutukset | 
 
 
