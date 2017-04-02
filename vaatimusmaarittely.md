@@ -53,7 +53,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 
 ## Asiakaspolku (Customer Journey)
 - Oppilaan asiakaspolku
-![Oppilaan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/oppilaspolku.png?raw=true)
+![Oppilaan asiakaspolku](https://github.com/TuomasL96/ttos0100/blob/master/Oppilaan%20polku%20v3.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
