@@ -17,7 +17,6 @@ Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia.
 | REQ001 | Sivulta ei voi jatkaa ennen kuin painaa OK | toiminnallinen |
 
 
-
 ### Ominaisuuteen liittyvät testitapaukset
 | Testi | 
 |:-:|
