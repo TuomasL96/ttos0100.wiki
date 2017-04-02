@@ -39,5 +39,12 @@ Koulutusvastaava
 ![Hakkeri Haavinen](https://github.com/TuomasL96/ttos0100/blob/master/Haavinen.png)
 - 15v tietotekniikasta kiinnostunut teini, jonka harrastuksiin kuuluvat SQL-injektiot ja palvelunestohyökkäykset.
 - Arvo:Raha,Maine
-### Ryhmä:
+### Sidosryhmä:
 Uhka
+
+# Toimeksiantaja Tommi
+![Toimeksiantaja](https://github.com/TuomasL96/ttos0100/blob/master/business.png)
+- 45v menestynyt IT-alan yrittäjä, jolla on töidensä takia aina kiire paikasta toiseen. Pyrkii kuitenkin aina löytämään aikaa alaistensa neuvontaan.
+- Arvo:Raha,Maine
+### Sidosryhmä:
+Toimeksiantaja
