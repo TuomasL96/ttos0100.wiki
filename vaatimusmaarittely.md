@@ -120,7 +120,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 
 # Testaus ja laadunvarmistus
 ### Testattavuus
-| Id | Vaatimuksen kuvaus | Lähde | kategoria | 
+| Id | Testin kuvaus | Lähde | kategoria | 
 |:-:|:-:|:-:|:-:|
 | TT001 | [Sisäänkirjautuminen](https://github.com/TuomasL96/ttos0100/wiki/Sis%C3%A4%C3%A4nkirjautuminen-testi)| [REQ007](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements) | Testattavuus | 
 | TT002 | [Tiedostojen uploadaaminen](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi) | [REQ007](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) | Testattavuus | 
