@@ -61,7 +61,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
 
-## Touchpoint (sequence diagram)
+## Viestiyhteyskaavio
 ![Touchpoint](https://github.com/TuomasL96/ttos0100/blob/master/Touchpoint.png?raw=true)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
