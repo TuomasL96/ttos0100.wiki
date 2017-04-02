@@ -20,7 +20,7 @@ Oppilaan täytyy pystyä lähettämään tiedostoja palveluun, jotta opinnäytet
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
 | REQ001 | Pitää toimia kaikilla käytetyimmillä selaimilla | käytettävyys |
-| REQ002 | Palvelua toimii vaikka käyttäjiä olisi paljon (ruuhkanhallinta)| tietoturva |
+| REQ002 | Palvelu toimii vaikka käyttäjiä olisi paljon (ruuhkanhallinta)| tietoturva |
 | REQ003 | Palvelu toimii ilman flashia tai muita laajennuksia | suorituskyky/tietoturva |
 | REQ004 | Järjestelmä hyväksyy vain tiettyjä tiedostomuotoja | tietoturva |
 
