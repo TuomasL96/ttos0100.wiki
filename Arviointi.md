@@ -24,8 +24,8 @@ Arviointi tapahtuu jokaiselle osapuolella lähetettävän linkin avulla.
 8. Palvelu tallentaa käyttäjän arvion opinnäytetyötietokantaan.
 9. Palvelu kertoo käyttäjälle että vastaukset on tallennettu.
 ### Poikkeukset
-2.1 Palvelu ei saa yhteyttä tietokantaan
-5.1 Käyttäjä ei voi avata linkkiä lomakkeeseen
-7.1 Lomakkeen eteenpäin lähetys epäonnistuu
+- 2.1 Palvelu ei saa yhteyttä tietokantaan
+- 5.1 Käyttäjä ei voi avata linkkiä lomakkeeseen
+- 7.1 Lomakkeen eteenpäin lähetys epäonnistuu
 ### Lopputulos
 Kaikki käyttäjät ovat arvostelleet opinnäytetyön
