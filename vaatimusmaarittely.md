@@ -9,7 +9,7 @@
 * [Sidosryhmäkuva](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleiset käyttötapaukset](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
-* [Viestiyhteyskaavio](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#Viestiyhteyskaavio)
+* [Viestiyhteyskaavio](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#viestiyhteyskaavio)
 * [Yleiset toiminnalliset vaatimukset](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](https://github.com/TuomasL96/ttos0100/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
