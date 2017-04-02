@@ -21,4 +21,9 @@ Oppilaan täytyy pystyä lähettämään tiedostoja palveluun, jotta opinnäytet
 | REQ001 | Tiedostot pitää tarkistaa turvallisiksi | tietoturva |
 | REQ002 | Vain hyväksyttyjä tiedostomuotoja voidaan uploadata esim. docx ja pdf | tietoturva |
 
+### Ominaisuuteen liittyvät testitapaukset
+| Testi | 
+|:-:|
+| [Testi 2: Upload](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi)| 
+
 
