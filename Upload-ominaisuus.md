@@ -22,8 +22,8 @@ Oppilaan täytyy pystyä lähettämään tiedostoja palveluun, jotta opinnäytet
 | REQ002 | Vain hyväksyttyjä tiedostomuotoja voidaan uploadata esim. docx ja pdf | tietoturva |
 
 ### Ominaisuuteen liittyvät testitapaukset
-| Testi | 
-|:-:|
-| [Testi 2: Upload](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi)| 
+| id | Testin kuvaus | 
+|:-:|:-:|
+| TT002 |[Upload](https://github.com/TuomasL96/ttos0100/wiki/Upload-Testi)| 
 
 
