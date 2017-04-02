@@ -6,7 +6,7 @@ Oppilas pystyy lataamaan tiedostoja palveluun. Pääasiassa raportin päivitetty
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
 
-### Ominaisuuten littyvä käyttöliittymä tai mockup
+### Ominaisuuten liittyvä käyttöliittymä tai mockup
 ![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/kuva2.png)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
