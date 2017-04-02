@@ -20,8 +20,8 @@ Korjausehdotusviestit ja arvostelun voi tallentaa myöhemmin jatkamista varten.
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Käyttäjälle tulee ilmoittaa jos hän yrittää poistua tallentamatta | käytettävyys |
-| REQ002 | Tallennuksen onnistumisesta tulee tulla ilmoitus | käytettävyys |
+| REQ001 | Pitää toimia kaikilla käytetyimmillä selaimilla | käytettävyys |
+| REQ002 | Palvelua toimii vaikka käyttäjiä olisi paljon (ruuhkanhallinta) | käytettävyys |
 
 ### Ominaisuuteen liittyvät testitapaukset
 | id | Testin kuvaus|
