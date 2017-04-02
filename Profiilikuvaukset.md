@@ -4,8 +4,7 @@
 - Arvo: Ura
 ### Sidosryhmä:
 Oppilas
-### Välineet:
-Häneltä löytyy tietokoneen lisäksi paljon kaikenlaista IT-kamaa.
+
 
 # Opiskelija Olivia
 ![Opiskelija Olivia](https://github.com/TuomasL96/ttos0100/blob/master/Olivia.png)
