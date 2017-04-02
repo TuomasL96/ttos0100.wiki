@@ -13,13 +13,12 @@ Oppilas pystyy lataamaan tiedostoja palveluun. Pääasiassa raportin päivitetty
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
 | REQ001 | Käyttäjän pitää pystyä lähettämään useita tiedostoja | toiminnallinen |
-| REQ001 | Käyttäjän pitää pystyä lähettämään useita tiedostoja | toiminnallinen |
-
 
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
 | REQ001 | Tiedostot pitää tarkistaa turvallisiksi | tietoturva |
+| REQ002 | Vain hyväksyttyjä tiedostomuotoja voidaan uploadata esim. docx ja pdf | tietoturva |
 
 
