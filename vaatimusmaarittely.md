@@ -74,7 +74,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 | REQ004 | Opinnäytetyö pitää pystyä poistamaan. | toiminnallinen |
 | REQ005 | Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja. | toiminnallinen |
 | REQ006 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi ect ei tapahdu tietyn ajan kuluessa. | toiminnallinen |
-| REQ007 | Teidostojen uploadaaminen | toiminnallinen |
+| REQ007 | Tiedostojen uploadaaminen | toiminnallinen |
 | REQ008 | Arvostelu linkkien toiminta loppuu arvostelun jälkeen | toiminnallinen |
 | REQ009 | Käyttäjät kirjataan ulos tietyn aikamäärän poissaolon jälkeen | toiminnallinen |
 | REQ010 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
