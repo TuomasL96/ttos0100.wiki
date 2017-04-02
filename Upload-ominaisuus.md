@@ -12,14 +12,16 @@ Oppilaan täytyy pystyä lähettämään tiedostoja palveluun, jotta opinnäytet
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Käyttäjän pitää pystyä lähettämään useita tiedostoja | toiminnallinen |
+| REQ007 | Tiedostojen uploadaaminen | toiminnallinen |
 
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Tiedostot pitää tarkistaa turvallisiksi | tietoturva |
-| REQ002 | Vain hyväksyttyjä tiedostomuotoja voidaan uploadata esim. docx ja pdf | tietoturva |
+| REQ001 | Pitää toimia kaikilla käytetyimmillä selaimilla | käytettävyys |
+| REQ002 | Palvelua toimii vaikka käyttäjiä olisi paljon (ruuhkanhallinta)| tietoturva |
+| REQ003 | Palvelu toimii ilman flashia tai muita laajennuksia | suorituskyky/tietoturva |
+
 
 ### Ominaisuuteen liittyvät testitapaukset
 | id | Testin kuvaus | 
