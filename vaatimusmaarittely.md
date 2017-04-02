@@ -48,7 +48,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 
 [Profiilikuvaukset](https://github.com/TuomasL96/ttos0100/wiki/Profiilikuvaukset)
 ## Sidosryhmäkuva (Stakeholder map)
-![](https://github.com/TuomasL96/ttos0100/blob/master/sidosryhm%C3%A42.png?raw=true)
+![](https://github.com/TuomasL96/ttos0100/blob/master/sidosryhm%C3%A4kaavio.png?raw=true)
 
 
 ## Asiakaspolku (Customer Journey)
