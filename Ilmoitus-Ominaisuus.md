@@ -14,8 +14,13 @@ Järjestelmä ilmoittaa opettajalle jos hän ei ole tarkastanut uusia muutoksia.
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Sivulta ei voi jatkaa ennen kuin painaa OK | toiminnallinen |
+| REQ001 | Sovelluksen pitää ilmoittaa kuittauksesta | toiminnallinen |
+| REQ002 | Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi ect ei tapahdu tietyn ajan kuluessa. | toiminnallinen |
 
+### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
+| Id | Vaatimus | Kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Virheilmoitkset selkeitä | käytettävyys |
 
 ### Ominaisuuteen liittyvät testitapaukset
 | id | Testin kuvaus|
