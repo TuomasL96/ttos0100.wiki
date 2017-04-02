@@ -13,7 +13,7 @@ Opinnäytetyö arvioidaan lomakkeella johonka linkki tulee sähköpostilla. arvo
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
 | REQ001 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
-| REQ002 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
+| REQ002 | Arvostelu linkkien toiminta loppuu arvostelun jälkeen | toiminnallinen |
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
