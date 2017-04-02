@@ -12,15 +12,13 @@ Opinnäytetyö arvioidaan lomakkeella johonka linkki tulee sähköpostilla. arvo
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Satunnaiset arvostelulinkit | toiminnallinen |
-| REQ002 | arvostelulinkit sähköpostitse | toiminnallinen |
-| REQ003 | arvostelulinkit lakkaavat toimimasta kun työ on arvosteltu | toiminnallinen |
-| REQ004 | Arvostelulomakkeessa oltava linkki josta lukea opinnäytetyö | toiminnallinen |
+| REQ001 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
+| REQ002 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Pitää pystyä jatkamaan arvostelua myöhemmin | ei-toiminnallinen |
+| REQ001 | Pitää toimia kaikilla käytetyimmillä selaimilla | käytettävyys |
 
 
 ### Ominaisuuteen liittyvät testitapaukset
