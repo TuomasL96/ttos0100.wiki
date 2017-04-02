@@ -1,7 +1,7 @@
-## Upload (lataa)
+## Upload (tiedostojen lähetys)
 
 ### Kuvaus
-Oppilas pystyy lataamaan tiedostoja palveluun. Pääasiassa raportin päivitettyjä versioita.
+Oppilaan täytyy pystyä lähettämään tiedostoja palveluun, jotta opinnäytetyön uusien versioiden tarkastaminen helpottuu nykyisestä paperiversioista.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 [Raportin päivitys](https://github.com/TuomasL96/ttos0100/wiki/Raportin-p%C3%A4ivitys)
