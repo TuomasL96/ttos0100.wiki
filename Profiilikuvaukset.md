@@ -2,36 +2,36 @@
 ![Opiskelija Otava](https://github.com/TuomasL96/ttos0100/blob/master/otava.png)
 - Tietotekniikan opiskelija joka on valmistumassa ajallaan ja hyvin arvosanoin. Innokas ja valmis astumaan työelämään.
 - Arvo: Ura
-### Ryhmä:
-Asiakas
+### Sidosryhmä:
+Oppilas
 
 # Opiskelija Olivia
 ![Opiskelija Olivia](https://github.com/TuomasL96/ttos0100/blob/master/Olivia.png)
 - JAMK:in opiskelija joka on valmistumassa, opiskelija otavan kaveri. Ei ota opintoja tosissaan ja jättää aina kaikki työt viime tinkaan.
 - Arvo: Hauskanpito
-### Ryhmä:
-Asiakas
+### Sidosryhmä:
+Vertaisarvioija
 
 # Ohjaaja Olli
 ![Ohjaaja Olli](https://github.com/TuomasL96/ttos0100/blob/master/Olli.png)
 - Ammattitaitoinen ohjelmoinnin opettaja joka on ollut töissä alalla useita vuosia.
 - Arvo: Ura,Perhe
-### Ryhmä: 
-Asiakas
+### Sidosryhmä:
+Ohjaaja 1
 
 # Ohjaaja Henna
 ![ohjaaja henna](https://github.com/TuomasL96/ttos0100/blob/master/Henna.png)
 - Nuori opettaja joka on energinen ja avulias. Pitää arviointijärjestelmän nettiin sijottamista hyvänä asiana.
 - Arvo: Ammatti
-### Ryhmä: 
-Asiakas
+### Sidosryhmä:
+Ohjaaja 2
 
 # Koulutusvastaava Kari
 ![Koulutusvataaja Kari](https://github.com/TuomasL96/ttos0100/blob/master/Kari.png)
 - Iäkäs opettaja joka pitää työstään, mutta ei uusista teknologioista. On järjestelmää vastaan ja tekisi mieluummin kaiken paperille.
 - Arvo: Ura,Perhe
-### Ryhmä:
-Asiakas
+### Sidosryhmä:
+Koulutusvastaava
 
 # Hakkeri Haavinen
 ![Hakkeri Haavinen](https://github.com/TuomasL96/ttos0100/blob/master/Haavinen.png)
