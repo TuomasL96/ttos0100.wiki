@@ -21,3 +21,10 @@ Opinnäytetyö arvioidaan lomakkeella johonka linkki tulee sähköpostilla. arvo
 | Id | Vaatimus | Kategoria |
 |:-:|:-:|:-:|
 | REQ001 | Pitää pystyä jatkamaan arvostelua myöhemmin | ei-toiminnallinen |
+
+
+### Ominaisuuteen liittyvät testitapaukset
+| Testi | 
+|:-:|
+| [Testi 3: Arviointilomakkeen täyttö](https://github.com/TuomasL96/ttos0100/wiki/Arviointilomakkeen-t%C3%A4ytt%C3%B6-testi)| 
+| [Testi 5: Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi)| 
