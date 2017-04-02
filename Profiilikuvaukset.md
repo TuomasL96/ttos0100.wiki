@@ -1,5 +1,5 @@
 # Opiskelija Otava
-![Opiskelija Otava](https://upload.wikimedia.org/wikipedia/en/1/13/Stick_figure.png)
+![Opiskelija Otava](https://github.com/TuomasL96/ttos0100/blob/master/otava.png)
 - Tietotekniikan opiskelija joka on valmistumassa ajallaan ja hyvin arvosanoin. Innokas ja valmis astumaan työelämään.
 - Arvo: Ura
 ### Ryhmä:
