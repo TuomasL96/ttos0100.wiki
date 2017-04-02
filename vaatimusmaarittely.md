@@ -78,6 +78,8 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 | REQ008 | Arvostelu linkkien toiminta loppuu arvostelun jälkeen | toiminnallinen |
 | REQ009 | Käyttäjät kirjataan ulos tietyn aikamäärän poissaolon jälkeen | toiminnallinen |
 | REQ010 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
+| REQ011 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | toiminnallinen |
+| REQ012 | Järjestelmään voi kirjautua JAMK:in tunnuksilla | toiminnallinen |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
@@ -88,8 +90,6 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 | REQ003 | Pitää toimia kaikilla käytetyimmillä selaimilla | Käytettävyys |
 | REQ004 | Virheilmoitkset selkeitä | Käytettävyys |
 | REQ005 | Näkörajoitteisille sopiva käyttöliittymä | Käytettävyys |
-| REQ006 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | Tiedon hallinta |
-| REQ007 | Järjestelmään voi kirjautua JAMK:in tunnuksilla | Käytettävyys |
 
 ### Suorituskyky? (Performance)
 
