@@ -113,9 +113,10 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 
 | Ominaisuus | Prioriteetti | 
 | :-: | :-: | 
-| [Ilmoitus](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-Ominaisuus) |Keskitaso | 
 | [Upload](https://github.com/TuomasL96/ttos0100/wiki/Upload-ominaisuus) | Korkea | 
 | [Arvostelu](https://github.com/TuomasL96/ttos0100/wiki/Arvostelu-ominaisuus) | Korkea |
+| [Tallennus](https://github.com/TuomasL96/ttos0100/wiki/Tallennus-ominaisuus) | Keskitaso |
+| [Ilmoitus](https://github.com/TuomasL96/ttos0100/wiki/Ilmoitus-Ominaisuus) |Keskitaso | 
 
 
 # Testaus ja laadunvarmistus
