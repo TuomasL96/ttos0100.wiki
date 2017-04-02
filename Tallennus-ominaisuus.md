@@ -10,7 +10,6 @@ Korjausehdotusviestit ja arvostelun voi tallentaa myöhemmin jatkamista varten.
 [Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
 ### Ominaisuuten liittyvä käyttöliittymä tai mockup
-- tämän viestin sijasta voisi tulla esim. varmistus uloskirjautumisesta tai tiedoston lähettämisestä.
 ![käyttöliittymä](https://github.com/TuomasL96/ttos0100/raw/master/kuva4.png?raw=true)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
