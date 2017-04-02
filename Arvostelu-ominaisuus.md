@@ -6,7 +6,7 @@ Opinnäytetyö arvioidaan lomakkeella johonka linkki tulee sähköpostilla. arvo
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 [Opinnäytetyön arviointi](https://github.com/TuomasL96/ttos0100/wiki/Arviointi)
 
-### Ominaisuuten littyvä käyttöliittymä tai mockup
+### Ominaisuuten liittyvä käyttöliittymä tai mockup
 ![käyttöliittymä](https://github.com/TuomasL96/ttos0100/blob/master/kuva3.1.png?raw=true)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
