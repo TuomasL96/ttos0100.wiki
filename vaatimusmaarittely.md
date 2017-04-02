@@ -108,6 +108,7 @@ Henna on antanut viimeiset korjausehdotukset ja oppilas korjannut työnsä niide
 ## Palvelu MockUp-prototyyppi
 ![mockup ](https://github.com/TuomasL96/ttos0100/blob/master/kuva1.png)
 [Mockup kuvat only](https://github.com/TuomasL96/ttos0100/wiki/Mockup)
+
 [Ninjamock prototyyppi](https://ninjamock.com/s/CT6NL)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
