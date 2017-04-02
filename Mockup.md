@@ -1,4 +1,5 @@
-
+# Mockup kuvat käyttöliittymästä
+- Sivujen välillä liikkumiseen tarvitavat näppäimet puuttuvat kuvista!
 ### login
 ![login](https://github.com/TuomasL96/ttos0100/blob/master/kuva1.png?raw=true)
 ### Opiskelijan päänäyttö
