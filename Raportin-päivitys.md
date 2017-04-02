@@ -11,9 +11,14 @@
 - Kun molemmat ovat sitä mieltä, että työ on valmis, Ohjaaja hyväksyy raportin eteenpäinviemisen
 - Ohjaaja lähettää raportin eteenpäin
 ### Ehdot
+- Opinnäytetyön aihe pitää olla hyväksytty ja arvioijat määrätty
 
 ### Käyttötapauksen kuvaus 
-
+1. Oppilas lähettää palveluun ensimmäisen version opinnäytetyöstään.
+2. Ohjaaja 1 antaa korjausehdotuksia.
+3. Oppilas korjaa niiden mukaisesti ja lähetää uuden version tarkastettavaksi.
+4. Tämä jatkuu kunnes korjausehdotuksia ei enää ole.
+5. Kun se on oppilaan mielestä valmis, lähettää ohjaaja 1 sen eteenpäin.
 ### Poikkeukset
 -
 ### Lopputulos
