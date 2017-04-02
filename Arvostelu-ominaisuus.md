@@ -24,7 +24,7 @@ Opinnäytetyö arvioidaan lomakkeella johonka linkki tulee sähköpostilla. arvo
 
 
 ### Ominaisuuteen liittyvät testitapaukset
-| Testi | 
-|:-:|
-| [Testi 3: Arviointilomakkeen täyttö](https://github.com/TuomasL96/ttos0100/wiki/Arviointilomakkeen-t%C3%A4ytt%C3%B6-testi)| 
-| [Testi 5: Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi)| 
+| id | Testin kuvaus|
+|:-:| :-:|
+| TT003 |[Arviointilomakkeen täyttö](https://github.com/TuomasL96/ttos0100/wiki/Arviointilomakkeen-t%C3%A4ytt%C3%B6-testi)| 
+| TT005 |[Arviointilinkkien luonti](https://github.com/TuomasL96/ttos0100/wiki/Arviointilinkkien-luonti--testi)| 
