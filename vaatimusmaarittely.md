@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-Opinnäytetyön arviointi JAMK:issa vaatii tällä hetkellä paljon paperisotaa, eivätkä kaikki käytä sitä arvioitaessa JAMK:in arvostelupohjaa. JAMK on näin sähköisen opinnäytetyön arviointijärjestelmän tarpeessa.
+Opinnäytetyön arviointi JAMK:issa vaatii tällä hetkellä paljon paperisotaa, eivätkä kaikki arvioitaessa JAMK:in arvostelupohjaa. JAMK on näin sähköisen opinnäytetyön arviointijärjestelmän tarpeessa.
 
 ### Palvelukuvaus
 
